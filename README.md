@@ -1,7 +1,7 @@
 # SearchDash - Search Platform
 + Built with OpenSearch (open-source Elasticsearch alternative)
 
-An intelligent search platform built with OpenSearch that provides enhanced product discovery and location-based insights for e-commerce applications.
+An intelligent search platform built with OpenSearch that provides enhanced product discovery and location-based insights for your data application.
 
 ## Architecture
 <img width="1564" height="360" alt="image" src="https://github.com/user-attachments/assets/c01efa57-eaaa-4b2c-b24b-70dcee0da6a5" />
