@@ -41,7 +41,7 @@ An intelligent search platform built with OpenSearch that provides enhanced prod
 - Distance-based filtering and ranking
 - Location-aware trend analysis
   
-### [📖 API Documentation](./phase1-opensearch-api/api.md)
+### [📖 API Documentation]([./phase1-opensearch-api/api.md](https://github.com/Shahsmit075/open-search-fe/blob/master/api.md))
 ```
 /api/search/:indexName     # Fuzzy product search
 /api/geo/search            # Location-based search
