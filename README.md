@@ -1,70 +1,55 @@
-# Getting Started with Create React App
+# SearchDash - Search Platform (based on working of ElasticSearch)
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+An intelligent search platform built with OpenSearch that provides enhanced product discovery and location-based insights for e-commerce applications.
 
-## Available Scripts
+## Architecture
+<img width="1564" height="360" alt="image" src="https://github.com/user-attachments/assets/c01efa57-eaaa-4b2c-b24b-70dcee0da6a5" />
 
-In the project directory, you can run:
+## Project Structure
 
-### `npm start`
+```
+├── backend-service/     # Backend API
+│   ├── server.js             # Main API server
+│   ├── setup-ecommerce-index.js  # Index configuration
+│   └── test-api.js           # API testing suite
+└── frontend-worker/       # Frontend React app
+```
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Features
 
-### `npm test`
+### Enhanced Product Search
+- **Fuzzy matching**
+- **Custom relevance scoring**, 
+- **Multi-field search**
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+### Location-Based Discovery
+- **Geo-spatial search** - find products by location proximity
+- **Distance-based ranking** - prioritizes nearby results
+- **Local market insights** - discover popular items in specific areas
 
-### `npm run build`
+## Implementations Extras
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Custom Search Parameters
+- Tuned fuzzy search parameters for better relevance
+- Optimized `fuzziness`, `max_expansions`, and scoring algorithms
+- Nested product structure for accurate aggregations
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+### Geo-Spatial Features
+- City-to-coordinates mapping
+- Distance-based filtering and ranking
+- Location-aware trend analysis
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+## API Endpoints 
+```
+/api/search/:indexName     # Fuzzy product search
+/api/geo/search            # Location-based search
+/api/analytics/products    # Product analytics
+/api/dashboard/overview    # Sales overview
+```
+## Use Cases
 
-### `npm run eject`
-
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
-
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
-
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
-
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
-
-## Learn More
-
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
-
-To learn React, check out the [React documentation](https://reactjs.org/).
-
-### Code Splitting
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
-
-### Analyzing the Bundle Size
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
-
-### Making a Progressive Web App
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
-
-### Advanced Configuration
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
-
-### Deployment
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
-
-### `npm run build` fails to minify
-
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+- E-commerce product search with fuzzy matching
+- Location-based product discovery
+- Local market trend analysis
+- Real-time sales analytics and insights
