@@ -1,4 +1,5 @@
-# SearchDash - Search Platform (based on working of ElasticSearch)
+# SearchDash - Search Platform
++ Built with OpenSearch (open-source Elasticsearch alternative)
 
 An intelligent search platform built with OpenSearch that provides enhanced product discovery and location-based insights for e-commerce applications.
 
@@ -39,8 +40,8 @@ An intelligent search platform built with OpenSearch that provides enhanced prod
 - City-to-coordinates mapping
 - Distance-based filtering and ranking
 - Location-aware trend analysis
-
-## API Endpoints 
+  
+### [📖 API Documentation](./phase1-opensearch-api/api.md)
 ```
 /api/search/:indexName     # Fuzzy product search
 /api/geo/search            # Location-based search
